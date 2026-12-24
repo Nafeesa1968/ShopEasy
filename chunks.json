@@ -1,0 +1,30 @@
+[
+  {
+    "source": "1_orders.pdf",
+    "text": "ShopEasy: Orders and Cancellation How do I place an order? Add items to your cart, enter your address, choose a payment method and confirm. You will get an order number by SMS and email. Can I cancel my order? Yes, free of charge before dispatch, from My Orders or through support. After dispatch, refuse delivery or request a return. Can I change my address? Address changes are possible only before dispatch. Out of stock If an item is unavailable after ordering, we inform you within 1 working day"
+  },
+  {
+    "source": "1_orders.pdf",
+    "text": "after ordering, we inform you within 1 working day and refund any payment."
+  },
+  {
+    "source": "2_shipping.pdf",
+    "text": "ShopEasy: Shipping and Delivery How long is delivery? Dispatch takes 1 to 2 working days. Delivery takes 2 to 4 working days in major cities and 4 to 7 elsewhere. What does delivery cost? PKR 200. Free on orders of PKR 3,000 or more. How do I track my order? Use the tracking link sent at dispatch, or open My Orders. Do you ship abroad? No, we deliver within Pakistan only. Missed delivery The courier makes 2 attempts before returning the parcel."
+  },
+  {
+    "source": "3_returns_refunds.pdf",
+    "text": "ShopEasy: Returns and Refunds Return window 7 days from delivery. Items must be unused with original packaging. Non-returnable items Innerwear, cosmetics that have been opened, perishable goods and gift cards. Damaged or wrong item Report it within 48 hours with photos. ShopEasy pays the return shipping. Refund time 5 to 7 working days after inspection, to the original method. Cash on delivery refunds go by bank transfer."
+  },
+  {
+    "source": "4_payments.pdf",
+    "text": "ShopEasy: Payments and Offers Payment methods Cash on delivery, debit or credit card, and bank transfer. Cash on delivery limit Up to PKR 20,000 per order. Charged twice? Send the transaction ID to support. A duplicate charge is refunded within 7 working days. Promo codes One code per order. Codes have no cash value."
+  },
+  {
+    "source": "5_warranty_privacy.pdf",
+    "text": "ShopEasy: Warranty and Privacy Warranty Electronics carry a 6 month warranty against manufacturing defects. Physical and water damage are not covered. Warranty claim Send your order number, photos and a description to support. What data do you keep? Name, contact details, address and order history. We do not sell customer data. Delete my data Email privacy@shopeasy.example. We reply within 30 days."
+  },
+  {
+    "source": "6_support.pdf",
+    "text": "ShopEasy: Customer Support Support hours Monday to Saturday, 9 AM to 8 PM Pakistan time. Contact Email support@shopeasy.example. We reply within 24 working hours. Complaints Unresolved issues are escalated to a supervisor within 2 working days. Account help Use Forgot Password on the login page. Support will never ask for your password or card PIN."
+  }
+]
